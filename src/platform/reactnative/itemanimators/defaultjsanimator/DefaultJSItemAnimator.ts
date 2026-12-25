@@ -8,7 +8,7 @@ interface UnmountAwareView extends View {
 
 /**
  * Default implementation of RLV layout animations for react native. These ones are purely JS driven. Also, check out DefaultNativeItemAnimator
- * for an implementation on top of LayoutAnimation. We didn't use it by default due the fact that LayoutAnimation is quite
+ * for an implementation on top of LayoutAnimation. We didn't use it by default due to the fact that LayoutAnimation is quite
  * unstable on Android and to avoid unnecessary interference with developer flow. It would be very easy to do so manually if
  * you need to. Check DefaultNativeItemAnimator for inspiration. LayoutAnimation definitely gives better performance but is
  * hardly customizable.
